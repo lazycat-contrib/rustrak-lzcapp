@@ -10,8 +10,8 @@ application:
       backend: http://rustrak:8080/
 services:
   rustrak:
-    # upstream: docker.io/rustrak/rustrak-server:v0.40.2
-    image: registry.lazycat.cloud/czyt/rustrak/rustrak-server:59c27a06c7727cbe
+    # upstream: docker.io/rustrak/rustrak-server:v0.41.0
+    image: registry.lazycat.cloud/czyt/rustrak/rustrak-server:2b341b9d790a5ad5
     user: root
     environment:
       - SESSION_SECRET_KEY={{ stable_secret "session_secret" }}
